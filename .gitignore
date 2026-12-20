@@ -1,0 +1,10 @@
+node_modules/
+research/
+*.log
+.env
+.env.*
+.DS_Store
+# never commit Garmin credentials or cached tokens
+connect-personal-api-key
+*bearer-token*.json
+tests/results.json

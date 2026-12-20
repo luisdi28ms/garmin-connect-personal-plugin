@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "garmin-connect-personal",
+  "version": "0.1.0",
+  "description": "Read your own Garmin Connect data (HRV, sleep, Body Battery, daily summaries, stress, activities and original activity files) through Garmin's official Garmin Connect Personal API.",
+  "author": {
+    "name": "Luis Monge",
+    "url": "https://github.com/luisdi28ms"
+  },
+  "homepage": "https://developer.garmin.com/gc-developer-program/personal/personal-api/",
+  "license": "MIT",
+  "keywords": ["garmin", "garmin-connect", "hrv", "sleep", "body-battery", "activities", "health", "mcp"]
+}
